@@ -92,7 +92,7 @@ Built from my work managing MacBooks, iPhones and iPads with Jamf Pro and suppor
 
 Want this adapted to your fleet (your own OS baselines, Teams or email alerts, a scheduled run, smart groups or an Intune version)? Get in touch:
 
-- Website (contact form): [inigogonzalezgarcia.github.io](https://inigogonzalezgarcia.github.io/about.html#contacto)
+- Website (contact form): [inigogonzalezgarcia.com](https://inigogonzalezgarcia.com/about.html#contacto)
 - LinkedIn: [linkedin.com/in/igonzalez93](https://www.linkedin.com/in/igonzalez93)
 
 ## License
